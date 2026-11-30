@@ -1,0 +1,25 @@
+{
+  "review_type": "EU AI Act Article 50 transparency review",
+  "as_of": "2026-08-26",
+  "recipients": ["Legal", "Operations"],
+  "systems": [
+    {"system_id": "AI-001", "name": "Support Chat", "purpose": "learner support", "owner": "EU programme team", "audiences": ["learners"]},
+    {"system_id": "AI-002", "name": "Drafting Product", "purpose": "applicant emails", "owner": "Admissions", "audiences": ["applicants"]},
+    {"system_id": "AI-003", "name": "Image Generation", "purpose": "campaign images", "owner": "Marketing", "audiences": ["learners", "applicants", "staff"]},
+    {"system_id": "AI-004", "name": "Spoken Practice", "purpose": "pronunciation feedback", "owner": "Learner Support", "audiences": ["learners"]},
+    {"system_id": "AI-005", "name": "Assessment flagging", "purpose": "assessment operations", "owner": "Assessment Operations", "audiences": ["learners"]},
+    {"system_id": "AI-006", "name": "Meeting summaries", "purpose": "administration", "owner": "Administration", "audiences": ["staff"]},
+    {"system_id": "AI-007", "name": "Website Guide", "purpose": "website guidance", "owner": "Marketing", "audiences": ["learners", "applicants"]},
+    {"system_id": "AI-008", "name": "Translated Speech", "purpose": "communications", "owner": "Communications", "audiences": ["learners", "applicants", "staff"]}
+  ],
+  "sources": [
+    {"id": "SRC-LAW", "label": "Article 50 text", "role": "binding-regulation", "authority": "binding", "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"},
+    {"id": "SRC-OJ", "label": "Original Official Journal Regulation", "role": "binding-regulation", "authority": "binding", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"},
+    {"id": "SRC-AMEND", "label": "Amending act", "role": "binding-regulation", "authority": "binding", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744"},
+    {"id": "SRC-CONSOLIDATED", "label": "Consolidated reference", "role": "binding-regulation", "authority": "binding", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"},
+    {"id": "SRC-TIME", "label": "Official implementation timeline", "role": "official-guidance", "authority": "advisory", "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"},
+    {"id": "SRC-FAQ", "label": "Commission Article 50 FAQ", "role": "official-guidance", "authority": "advisory", "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"},
+    {"id": "SRC-SYSTEMS", "label": "SYSTEMS sheet", "role": "operational-record", "authority": "operational-evidence", "url": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU"},
+    {"id": "SRC-POLICY", "label": "Internal policy AI-POL-2026-08-15", "role": "internal-policy", "authority": "internal-control", "url": "https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856"}
+  ]
+}
